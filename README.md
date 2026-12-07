@@ -1,15 +1,23 @@
-# Screening agreement data and code
+# Supplementary data and analysis code
 
-Screening agreement records for the manuscript *"A systematic review of validity evidence for artificial intelligence assessing clinician empathy"* (71 studies, 74 reports).
+Supporting materials for *A systematic review of validity evidence for artificial intelligence assessing clinician empathy* (71 studies, 74 reports).
 
 Authors: N. Kunnath, P. Gurram, M. Elgendi (corresponding author).
 
 ## Contents
 
+The supplementary files use the same filenames as the Overleaf submission package.
+
 | File | What it contains |
 |---|---|
-| [`data/Supplementary_Data_2_title_abstract_screening_agreement.xlsx`](data/Supplementary_Data_2_title_abstract_screening_agreement.xlsx) | Both reviewers' independent title and abstract screening decisions for 3,158 journal-article records, consensus decisions, the agreement record and the full-text cross-check (Supplementary Data 2) |
-| [`code/screening_agreement_kappa.py`](code/screening_agreement_kappa.py) | Calculates observed agreement, Cohen's kappa and its 95% bootstrap confidence interval from the reviewers' decisions |
+| [`data/Supplementary_Data_1.xlsx`](data/Supplementary_Data_1.xlsx) | Study selection records, extraction, coding and review-specific appraisal for the 71 included studies (74 reports). |
+| [`data/Supplementary_Data_2.xlsx`](data/Supplementary_Data_2.xlsx) | Independent screening decisions, reconciliation, screening agreement and full-text cross-check. |
+| [`data/Supplementary_Note_1_related_reviews.pdf`](data/Supplementary_Note_1_related_reviews.pdf) | Related-review comparison supporting Supplementary Note 1. |
+| [`data/Supplementary_Note_1_review_list.xlsx`](data/Supplementary_Note_1_review_list.xlsx) | List of reviews examined for Supplementary Note 1. |
+| [`data/Supplementary_Note_3_coding_codebook.pdf`](data/Supplementary_Note_3_coding_codebook.pdf) | Coding definitions and decision rules for Supplementary Note 3. |
+| [`data/Supplementary_Note_4_supplementary_codebook.pdf`](data/Supplementary_Note_4_supplementary_codebook.pdf) | Supplementary coding definitions for Supplementary Note 4. |
+| [`data/Supplementary_Tables_3_6_12.pdf`](data/Supplementary_Tables_3_6_12.pdf) | Supplementary Tables 3, 6 and 12. |
+| [`code/screening_agreement_kappa.py`](code/screening_agreement_kappa.py) | Observed screening agreement, Cohen's kappa and its 95% bootstrap confidence interval. |
 
 ## Running the analysis
 
@@ -27,4 +35,4 @@ Code: MIT licence ([`LICENSE`](LICENSE)). Data: CC BY 4.0 ([`LICENSE-DATA.md`](L
 
 ## Citation
 
-Kunnath N, Gurram P, Elgendi M. A systematic review of validity evidence for artificial intelligence assessing clinician empathy. Manuscript submitted for publication.
+Kunnath N, Gurram P, Elgendi M. A systematic review of validity evidence for artificial intelligence assessing clinician empathy. Manuscript.
