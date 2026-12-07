@@ -14,7 +14,7 @@ import numpy as np
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-XLSX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "Supplementary_Data_2_title_abstract_screening_agreement.xlsx"
+XLSX = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "Supplementary_Data_2.xlsx"
 N_BOOT = 100_000
 SEED = 20261116
 
